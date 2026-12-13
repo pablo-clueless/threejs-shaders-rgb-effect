@@ -4,8 +4,8 @@
   "version": "0.0.0",
   "source": "index.html",
   "scripts": {
-    "start": "parcel",
-    "build": "parcel build"
+    "start": "node initiate && parcel",
+    "build": "node initiate && parcel build"
   },
   "devDependencies": {
     "@parcel/transformer-glsl": "^2.5.0",
